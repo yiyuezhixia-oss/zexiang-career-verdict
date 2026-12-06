@@ -1,0 +1,12 @@
+node_modules/
+dist/
+_shots/
+_zhihu_skill/
+_ojo_ref/
+_*.json
+_*.html
+_*.js
+_*.mjs
+_*.zip
+.DS_Store
+*.log
